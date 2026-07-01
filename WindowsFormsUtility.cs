@@ -84,7 +84,6 @@ namespace CPUWindowsFormsFramework
                     id = (int)grid.Rows[rowindex].Cells[columnname].Value;
                 }
             }
-            //id = (int)gPresident.Rows[rowindex].Cells["PresidentId"].Value;
             return id;
         }
 
