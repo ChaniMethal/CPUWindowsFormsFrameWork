@@ -103,6 +103,8 @@ namespace CPUWindowsFormsFramework
             c.DisplayMember = displaymember;
             c.ValueMember = tablename + "Id";
             c.DataPropertyName = tablename + "Id";
+            c.DataPropertyName = tablename + "Id";
+            c.HeaderText = tablename;
             grid.Columns.Insert(0, c);
         }
 
